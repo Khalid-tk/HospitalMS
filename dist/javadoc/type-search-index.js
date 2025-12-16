@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"hospitalms","l":"Diagnosis"},{"p":"hospitalms","l":"Doctor"},{"p":"hospitalms","l":"HomeForm"},{"p":"hospitalms","l":"HospitalMS"},{"p":"hospitalms","l":"Login"},{"p":"hospitalms","l":"Patient"},{"p":"hospitalms","l":"Splash"}];updateSearchResults();
